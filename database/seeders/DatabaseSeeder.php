@@ -249,5 +249,7 @@ Staff: harvest and delivery records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
